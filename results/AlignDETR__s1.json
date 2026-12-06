@@ -1,0 +1,11 @@
+{
+ "model": "AlignDETR__s1",
+ "mAP50": 0.9429,
+ "pass": true,
+ "threshold": 0.6,
+ "config": "projects/align_detr/configs/aligndetr_k=2_r50_4scale_12ep.py",
+ "init": "aligndetr_r50_12ep.pth",
+ "epochs": 30,
+ "seed": 1,
+ "commit": "e244e6c3da3e84566728c52c21fb061d23ce0e2f"
+}
